@@ -1,0 +1,92 @@
+{
+  "prompt": "What are the best noise cancelling headphones in 2026?",
+  "brand": "Sony",
+  "domain": "sony.com",
+  "mentioned": true,
+  "mention_count": 2,
+  "first_position": 0,
+  "position_score": 1.0,
+  "share_of_voice_pct": 40.0,
+  "cited": false,
+  "cited_urls": [],
+  "citation_rank": null,
+  "competitors": [
+    {
+      "name": "Bose",
+      "mentioned": true,
+      "mention_count": 1,
+      "first_position": 376,
+      "cited": false,
+      "cited_urls": []
+    },
+    {
+      "name": "Apple",
+      "mentioned": true,
+      "mention_count": 2,
+      "first_position": 181,
+      "cited": false,
+      "cited_urls": []
+    },
+    {
+      "name": "Sennheiser",
+      "mentioned": false,
+      "mention_count": 0,
+      "first_position": null,
+      "cited": false,
+      "cited_urls": []
+    }
+  ],
+  "excerpt": "Sony's WH-1000XM6 is the top pick for best noise-cancelling headphones overall, according to Wirecutter. For budget buyers, Wirecutter recommends the Soundcore Space One, while the Apple AirPods Max 2, launched in March 2026 at $549, are among the ne",
+  "answer": "Sony's WH-1000XM6 is the top pick for best noise-cancelling headphones overall, according to Wirecutter. For budget buyers, Wirecutter recommends the Soundcore Space One, while the Apple AirPods Max 2, launched in March 2026 at $549, are among the newer premium options. For earbuds, CNET says the Sony WF-1000XM6 and Apple AirPods Pro 3 lead the noise-cancelling field, with Bose QuietComfort Ultra Earbuds (2nd gen) close behind.[1][2][3]",
+  "citations": [
+    {
+      "url": "https://www.nytimes.com/wirecutter/reviews/best-noise-cancelling-headphones/",
+      "title": "The 4 Best Noise-Cancelling Headphones of 2026 | Reviews by Wirecutter",
+      "snippet": "Whether you prefer over-ear or in-ear noise-cancelling headphones, we have recommendations to help bring peace to your next trip.",
+      "domain": "nytimes.com",
+      "source_type": "web",
+      "pub_date_utc": null,
+      "published_at": "2013-04-01T00:00:00",
+      "last_updated": null,
+      "ref_index": 1,
+      "start_index": 431,
+      "end_index": 434,
+      "matched_text": "e-cancelling field, with Bose QuietComfort Ultra Earbuds (2nd gen) close behind."
+    },
+    {
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-tested-four-of-the-best-wireless-noise-canceling-headphones-in-2026-and-theres-only-one-pair-id-buy-on-black-friday",
+      "title": "I tested four of the best wireless noise-canceling headphones ...",
+      "snippet": "With Black Friday's incoming discounts, is it worth opting for a mid-range set of cans that may drop to budget money? Not for me…",
+      "domain": "techradar.com",
+      "source_type": "web",
+      "pub_date_utc": null,
+      "published_at": "2026-11-22T11:00:00",
+      "last_updated": null,
+      "ref_index": 2,
+      "start_index": 434,
+      "end_index": 437,
+      "matched_text": "ancelling field, with Bose QuietComfort Ultra Earbuds (2nd gen) close behind.[1]"
+    },
+    {
+      "url": "https://www.cnet.com/tech/mobile/best-noise-canceling-headphones/",
+      "title": "Best noise-canceling...",
+      "snippet": "I've tested dozens of noise-canceling headphones. These are my current top picks at a variety of prices -- from high-end to budget models.",
+      "domain": "cnet.com",
+      "source_type": "web",
+      "pub_date_utc": null,
+      "published_at": "2026-11-24T18:35:35",
+      "last_updated": null,
+      "ref_index": 3,
+      "start_index": 437,
+      "end_index": 440,
+      "matched_text": "elling field, with Bose QuietComfort Ultra Earbuds (2nd gen) close behind.[1][2]"
+    }
+  ],
+  "web_search_triggered": true,
+  "model": "turbo",
+  "country": "DE",
+  "location": null,
+  "latency_ms": 15688,
+  "created_utc": null,
+  "created_at": null
+}
