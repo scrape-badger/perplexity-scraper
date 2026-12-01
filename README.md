@@ -367,7 +367,10 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 - [ChatGPT Scraper API](https://github.com/scrape-badger/chatgpt-scraper): Answers and cited sources from chatgpt.com, plus brand-visibility scoring
 - [Gemini Scraper API](https://github.com/scrape-badger/gemini-scraper): Answers and cited sources from gemini.google.com, plus brand-visibility scoring
+- [Copilot Scraper API](https://github.com/scrape-badger/copilot-scraper): Answers and cited sources from Copilot Search in Bing, plus brand-visibility scoring
+- [Grok Scraper API](https://github.com/scrape-badger/grok-scraper): Answers, web sources and X posts from Grok, plus brand-visibility scoring
 - [Google AI Mode Scraper API](https://github.com/scrape-badger/google-ai-mode-scraper): Google AI Mode answers and AI Overviews with their cited sources
+- [LLM Scraper API](https://github.com/scrape-badger/llm-scraper-api): Answers and sources from every major AI assistant, one example repo each
 
 ## Learn more
 
